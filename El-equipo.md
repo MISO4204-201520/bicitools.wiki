@@ -19,7 +19,7 @@
  <tr>
   <td rowspan="3" width="28%" valign="top"><img src="http://lorempixel.com/150/150/animals/2"></td>
   <td><strong>PEDRO PINEDA</strong></td>
-  <td align="center" width="20%"><img src="http://alopez.github.io/img/ico/github_icon.png"> <a href="https://github.com/canesito">canesito</a></td>
+  <td align="center" width="20%"><img src="http://alopez.github.io/img/ico/github_icon.png"> <a href="https://github.com/"></a></td>
  </tr>
  <tr>
   <td colspan="2"><em>Líder de Arquitectura</em></td>
