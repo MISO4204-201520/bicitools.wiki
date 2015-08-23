@@ -4,7 +4,7 @@
       <img src="https://raw.githubusercontent.com/Levaneng/line-fact/branch2/Miso.Fabricas.Principal.Web/Content/../Images/Ludwing-sq.png">
     </td>
     <td><strong>LUDWING BADILLO</strong></td>
-    <td align="center" width="15%"><img src="http://alopez.github.io/img/ico/github_icon.png"> <a href="https://github.com/lbadillo">lbadillo</a></td>
+    <td align="center" width="20%"><img src="http://alopez.github.io/img/ico/github_icon.png"> <a href="https://github.com/lbadillo">lbadillo</a></td>
  </tr>
  <tr>
   <td colspan="2"><em>Líder del Grupo</em></td>
@@ -19,7 +19,7 @@
  <tr>
   <td rowspan="3" width="28%" valign="top"><img src="http://lorempixel.com/150/150/animals/2"></td>
   <td><strong>PEDRO PINEDA</strong></td>
-  <td align="center" width="15%"><img src="http://alopez.github.io/img/ico/github_icon.png"> <a href="https://github.com/canesito">canesito</a></td>
+  <td align="center" width="20%"><img src="http://alopez.github.io/img/ico/github_icon.png"> <a href="https://github.com/canesito">canesito</a></td>
  </tr>
  <tr>
   <td colspan="2"><em>Líder de Arquitectura</em></td>
@@ -33,7 +33,7 @@
  <tr>
   <td rowspan="3" width="28%" valign="top"><img src="https://raw.githubusercontent.com/Levaneng/line-fact/branch2/Miso.Fabricas.Principal.Web/Images/jorge-sq.png"></td>
   <td ><strong>JORGE CASTRO</strong></td>
-  <td align="center" width="15%"><img src="http://alopez.github.io/img/ico/github_icon.png"> <a href="https://github.com/levaneng">levaneng</a></td>
+  <td align="center" width="20%"><img src="http://alopez.github.io/img/ico/github_icon.png"> <a href="https://github.com/levaneng">levaneng</a></td>
  </tr>
  <tr>
   <td colspan="2"><em>Líder de Activos</em></td>
@@ -47,7 +47,7 @@
  <tr>
   <td rowspan="3" width="28%" valign="top"><img src="https://raw.githubusercontent.com/Levaneng/line-fact/branch2/Miso.Fabricas.Principal.Web/Images/Taidy-sq.png"></td>
   <td><strong>TAIDY MARRUGO</strong></td>
-  <td align="center" width="15%"><img src="http://alopez.github.io/img/ico/github_icon.png"> <a href="https://github.com/tmarrugos">tmarrugos</a></td>
+  <td align="center" width="20%"><img src="http://alopez.github.io/img/ico/github_icon.png"> <a href="https://github.com/tmarrugos">tmarrugos</a></td>
  </tr>
  <tr>
   <td colspan="2"><em>Líder de Productos</em></td>
@@ -61,7 +61,7 @@
  <tr>
   <td rowspan="3" width="28%" valign="top"><img src="https://raw.githubusercontent.com/Levaneng/line-fact/branch2/Miso.Fabricas.Principal.Web/Images/Jhony-sq.png"></td>
   <td><strong>JHONY TORO</strong></td>
-  <td align="center" width="15%"><img src="http://alopez.github.io/img/ico/github_icon.png"> <a href="https://github.com/jhonyt37">jhonyt37</a></td>
+  <td align="center" width="20%"><img src="http://alopez.github.io/img/ico/github_icon.png"> <a href="https://github.com/jhonyt37">jhonyt37</a></td>
  </tr>
  <tr>
   <td colspan="2"><em>Líder de Configuración</em></td>
