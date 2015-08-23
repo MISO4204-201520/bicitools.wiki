@@ -1,4 +1,4 @@
-[[Home]]
+[[Home]]  
 [[Archivos adjuntos]]
 
 **Introducción**
