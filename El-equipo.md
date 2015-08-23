@@ -12,7 +12,7 @@
 </table>
 <table>
  <tr>
-  <td rowspan="3" width="28%" valign="top"><img src="http://lorempixel.com/150/150/animals/"></td>
+  <td rowspan="3" width="28%" valign="top"><img src="http://lorempixel.com/150/150/animals/2"></td>
   <td><strong>PEDRO PINEDA</strong></td>
  </tr>
  <tr>
