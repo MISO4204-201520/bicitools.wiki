@@ -19,7 +19,7 @@
   <td><em>Líder de Arquitectura</em></td>
  </tr>
  <tr>
-  <td>Es Ingeniero. Estudiante de Maestría de una Ingeniería pero no de Software de la Universidad de los Andes. Hombre, entre 20 a 30 años, y también trabaja. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus feugiat quam quis urna pellentesque, elementum mollis libero convallis.</td>
+  <td>Es Ingeniero. Estudiante de Maestría de una Ingeniería pero no de Software de la Universidad de los Andes. Hombre, entre 20 a 30 años, y también trabaja. Es una persona responsable, o eso dice ser; vive en Bogotá y es muy probable que sea colombiano.</td>
  </tr>
 </table>
 <table>
