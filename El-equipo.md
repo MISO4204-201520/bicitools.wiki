@@ -1,6 +1,6 @@
 <table>
  <tr>
-  <td rowspan="3"  width="28%"><img src="https://raw.githubusercontent.com/Levaneng/line-fact/branch2/Miso.Fabricas.Principal.Web/Content/../Images/Ludwing-sq.png"></td>
+  <td rowspan="3" width="28%" valign="top"><img src="https://raw.githubusercontent.com/Levaneng/line-fact/branch2/Miso.Fabricas.Principal.Web/Content/../Images/Ludwing-sq.png"></td>
   <td><strong>LUDWING BADILLO</strong></td>
  </tr>
  <tr>
@@ -12,7 +12,7 @@
 </table>
 <table>
  <tr>
-  <td rowspan="3"  width="28%"><img src=""></td>
+  <td rowspan="3" width="28%" valign="top"><img src=""></td>
   <td><strong>PEDRO PINEDA</strong></td>
  </tr>
  <tr>
@@ -24,7 +24,7 @@
 </table>
 <table>
  <tr>
-  <td rowspan="3"  width="28%"><img src="https://raw.githubusercontent.com/Levaneng/line-fact/branch2/Miso.Fabricas.Principal.Web/Images/jorge-sq.png"></td>
+  <td rowspan="3" width="28%" valign="top"><img src="https://raw.githubusercontent.com/Levaneng/line-fact/branch2/Miso.Fabricas.Principal.Web/Images/jorge-sq.png"></td>
   <td><strong>JORGE CASTRO</strong></td>
  </tr>
  <tr>
@@ -36,7 +36,7 @@
 </table>
 <table>
  <tr>
-  <td rowspan="3"  width="28%"><img src="https://raw.githubusercontent.com/Levaneng/line-fact/branch2/Miso.Fabricas.Principal.Web/Images/Taidy-sq.png"></td>
+  <td rowspan="3" width="28%" valign="top"><img src="https://raw.githubusercontent.com/Levaneng/line-fact/branch2/Miso.Fabricas.Principal.Web/Images/Taidy-sq.png"></td>
   <td><strong>TAIDY MARRUGO</strong></td>
  </tr>
  <tr>
@@ -48,7 +48,7 @@
 </table>
 <table>
  <tr>
-  <td rowspan="3"  width="28%"><img src="https://raw.githubusercontent.com/Levaneng/line-fact/branch2/Miso.Fabricas.Principal.Web/Images/Jhony-sq.png"></td>
+  <td rowspan="3" width="28%" valign="top"><img src="https://raw.githubusercontent.com/Levaneng/line-fact/branch2/Miso.Fabricas.Principal.Web/Images/Jhony-sq.png"></td>
   <td><strong>JHONY TORO</strong></td>
  </tr>
  <tr>
