@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td rowspan="3" width="28%" valign="top">
-      <img src="https://raw.githubusercontent.com/Levaneng/line-fact/branch2/Miso.Fabricas.Principal.Web/Content/../Images/Ludwing-sq.png">
+      <img src="https://github.com/Levaneng/line-fact/blob/master/Miso.Fabricas.Principal.Web/Images/Ludwing-sq.png">
     </td>
     <td><strong>LUDWING BADILLO</strong></td>
     <td align="center" width="20%"><img src="http://alopez.github.io/img/ico/github_icon.png"> <a href="https://github.com/lbadillo">lbadillo</a></td>
@@ -17,21 +17,21 @@
 
 <table>
  <tr>
-  <td rowspan="3" width="28%" valign="top"><img src="http://lorempixel.com/150/150/animals/2"></td>
+  <td rowspan="3" width="28%" valign="top"><img src="https://github.com/Levaneng/line-fact/blob/master/Miso.Fabricas.Principal.Web/Images/Pedro-sq.png"></td>
   <td><strong>PEDRO PINEDA</strong></td>
-  <td align="center" width="20%"><img src="http://alopez.github.io/img/ico/github_icon.png"> <a href="https://github.com/"></a></td>
+  <td align="center" width="20%"><img src="http://alopez.github.io/img/ico/github_icon.png"> <a href="https://github.com/PedroAPinedaR">PedroAPinedaR</a></td>
  </tr>
  <tr>
   <td colspan="2"><em>Líder de Arquitectura</em></td>
  </tr>
  <tr>
-  <td colspan="2">Es Ingeniero. Estudiante de Maestría de una Ingeniería pero no de Software de la Universidad de los Andes. Hombre, entre 20 a 30 años, y también trabaja. Es una persona responsable, o eso dice ser; tiene mucha experiencia, pero no se sabe en qué exactamente, vive en Bogotá y es muy probable que sea colombiano.</td>
+  <td colspan="2">Ingeniero de sistemas responsable, ágil, creativo, capaz de desarrollar y crear soluciones optimas a los problemas y labores asignadas, reconocido por el liderazgo y la forma de tratar Enviado desde mi iPhone.</td>
  </tr>
 </table>
 
 <table>
  <tr>
-  <td rowspan="3" width="28%" valign="top"><img src="https://raw.githubusercontent.com/Levaneng/line-fact/branch2/Miso.Fabricas.Principal.Web/Images/jorge-sq.png"></td>
+  <td rowspan="3" width="28%" valign="top"><img src="https://github.com/Levaneng/line-fact/blob/master/Miso.Fabricas.Principal.Web/Images/jorge-sq.png"></td>
   <td ><strong>JORGE CASTRO</strong></td>
   <td align="center" width="20%"><img src="http://alopez.github.io/img/ico/github_icon.png"> <a href="https://github.com/levaneng">levaneng</a></td>
  </tr>
@@ -45,7 +45,7 @@
 
 <table>
  <tr>
-  <td rowspan="3" width="28%" valign="top"><img src="https://raw.githubusercontent.com/Levaneng/line-fact/branch2/Miso.Fabricas.Principal.Web/Images/Taidy-sq.png"></td>
+  <td rowspan="3" width="28%" valign="top"><img src="https://github.com/Levaneng/line-fact/blob/master/Miso.Fabricas.Principal.Web/Images/Taidy-sq.png"></td>
   <td><strong>TAIDY MARRUGO</strong></td>
   <td align="center" width="20%"><img src="http://alopez.github.io/img/ico/github_icon.png"> <a href="https://github.com/tmarrugos">tmarrugos</a></td>
  </tr>
@@ -59,7 +59,7 @@
 
 <table>
  <tr>
-  <td rowspan="3" width="28%" valign="top"><img src="https://raw.githubusercontent.com/Levaneng/line-fact/branch2/Miso.Fabricas.Principal.Web/Images/Jhony-sq.png"></td>
+  <td rowspan="3" width="28%" valign="top"><img src="https://github.com/Levaneng/line-fact/blob/master/Miso.Fabricas.Principal.Web/Images/Jhony-sq.png"></td>
   <td><strong>JHONY TORO</strong></td>
   <td align="center" width="20%"><img src="http://alopez.github.io/img/ico/github_icon.png"> <a href="https://github.com/jhonyt37">jhonyt37</a></td>
  </tr>
