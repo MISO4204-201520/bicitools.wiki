@@ -1,3 +1,5 @@
+[[Home]]
+
 **Introducción**
 * [[Propuesta de Negocio]]
 * [[Lean Canvas]]
