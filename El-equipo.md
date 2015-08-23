@@ -19,7 +19,7 @@
  <tr>
   <td rowspan="3" width="28%" valign="top"><img src="https://github.com/Levaneng/line-fact/blob/master/Miso.Fabricas.Principal.Web/Images/Pedro-sq.png"></td>
   <td><strong>PEDRO PINEDA</strong></td>
-  <td align="center" width="20%"><img src="http://alopez.github.io/img/ico/github_icon.png"> <a href="https://github.com/PedroAPinedaR">PedroAPinedaR</a></td>
+  <td align="center" width="30%"><img src="http://alopez.github.io/img/ico/github_icon.png"> <a href="https://github.com/PedroAPinedaR">PedroAPinedaR</a></td>
  </tr>
  <tr>
   <td colspan="2"><em>Líder de Arquitectura</em></td>
