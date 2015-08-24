@@ -1,5 +1,13 @@
 # Bienvenido a la Wiki de Bicitools!!!!
 
-Todo el contenido lo podrás encontrar fácilmente en el costado derecho, debajo de la sección "Pages".
+**Introducción**
+* [[El Equipo]]
+* [[Propuesta de Negocio]]
+* [[Lean Canvas]]
+* [[Familia de Productos]]
+* [Presentacion LineFact](https://uniandes-my.sharepoint.com/personal/pa_pineda11_uniandes_edu_co/_layouts/15/WopiFrame.aspx?sourcedoc={FC5568EB-BF7F-42EF-8512-8C71E30A8FC2}&file=Fabric%20Sw%20y%20Lineas.pptx&action=default)
 
-En la sección [[Archivos adjuntos]] encontrarás una tabla con la lista de entregas que se vayan realizando
+
+**Requerimientos**
+* [[Casos de Uso]]
+* [Matriz Segmentos de Mercado](https://github.com/MISO4204-201520/bicitools/blob/master/docs/matriz.pdf)
