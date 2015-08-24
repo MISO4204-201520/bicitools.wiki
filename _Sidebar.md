@@ -5,7 +5,8 @@
 * [[Propuesta de Negocio]]
 * [[Lean Canvas]]
 * [[Familia de Productos]]
-* [[El equipo]]
+* [[El Equipo]]
 
 **Requerimientos**
-* [[Casos de uso]]
+* [[Casos de Uso]]
+* [[Matriz Segmentos del Mercado]]
