@@ -9,4 +9,4 @@
 
 **Requerimientos**
 * [[Casos de Uso]]
-* [[Matriz Segmentos del Mercado]]
+[rrr](https://github.com/lbadillo/SWLineFact/blob/master/matriz.pdf)
