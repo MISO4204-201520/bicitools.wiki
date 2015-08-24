@@ -2,10 +2,12 @@
 [[Archivos adjuntos]]
 
 **Introducción**
+* [[El Equipo]]
 * [[Propuesta de Negocio]]
 * [[Lean Canvas]]
 * [[Familia de Productos]]
-* [[El Equipo]]
+* [[Presentacion LineFact]]
+
 
 **Requerimientos**
 * [[Casos de Uso]]
