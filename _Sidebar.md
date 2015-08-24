@@ -9,4 +9,4 @@
 
 **Requerimientos**
 * [[Casos de Uso]]
-[rrr](https://github.com/lbadillo/SWLineFact/blob/master/matriz.pdf)
+* [Matriz de Segmentos](https://github.com/lbadillo/SWLineFact/blob/master/matriz.pdf)
