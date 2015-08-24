@@ -1,0 +1,1 @@
+# [Matriz de Segmentos de Mercado](https://github.com/lbadillo/SWLineFact/blob/master/matriz.pdf)
