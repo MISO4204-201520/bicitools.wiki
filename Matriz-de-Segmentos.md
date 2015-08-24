@@ -1,0 +1,1 @@
+[Matriz de Segmentos]((https://github.com/lbadillo/SWLineFact/blob/master/matriz.pdf))
