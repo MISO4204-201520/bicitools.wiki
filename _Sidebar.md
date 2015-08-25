@@ -6,7 +6,7 @@
 * [[Propuesta de Negocio]]
 * [[Lean Canvas]]
 * [[Familia de Productos]]
-* [Presentacion LineFact](https://uniandes-my.sharepoint.com/personal/pa_pineda11_uniandes_edu_co/_layouts/15/WopiFrame.aspx?sourcedoc={FC5568EB-BF7F-42EF-8512-8C71E30A8FC2}&file=Fabric%20Sw%20y%20Lineas.pptx&action=default)
+* [Presentacion LineFact](https://github.com/MISO4204-201520/bicitools/raw/master/docs/Fabric%20Sw%20y%20Lineas.pptx)
 
 
 **Requerimientos**
