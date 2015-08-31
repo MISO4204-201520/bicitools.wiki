@@ -9,4 +9,4 @@
 | Número de Hojas | 58 |
 | CTCR  | 0.027| 
 | Deads | 0|
-| opcionales Falsas| 0|
+| Opcionales Falsas| 0|
