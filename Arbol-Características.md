@@ -4,7 +4,7 @@
 # Resumen
 | Opción  | Valor | 
 | ------- | --------- | 
-| Configuraciones Válidas | Más de 121994|
+| Configuraciones Válidas | 1147901625|
 | Número Total Features | 73|
 | Número de Hojas | 58 |
 | CTCR  | 0.027| 
