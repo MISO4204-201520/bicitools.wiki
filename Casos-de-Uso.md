@@ -1,6 +1,6 @@
 ##Red social
 ![](https://github.com/MISO4204-201520/bicitools/blob/master/docs/Social.png)
-####Sistema básico encargado de la administración de la información básica de un usuario de la aplicación.
+#####Sistema básico encargado de la administración de la información básica de un usuario de la aplicación.
 
 ##Integración redes sociales
 ![](https://github.com/MISO4204-201520/bicitools/blob/master/docs/Integracion%20Redes%20Sociales.png)
