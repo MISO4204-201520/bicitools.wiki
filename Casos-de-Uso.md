@@ -1,14 +1,14 @@
 ##Red social
 ![](https://github.com/MISO4204-201520/bicitools/blob/master/docs/Social.png)
-###Sistema básico encargado de la administración de la información básica de un usuario de la aplicación.
+####Sistema básico encargado de la administración de la información básica de un usuario de la aplicación.
 
 ##Integración redes sociales
 ![](https://github.com/MISO4204-201520/bicitools/blob/master/docs/Integracion%20Redes%20Sociales.png)
-###Herramientas dedicadas a la interacción del usuario en la plataforma con las demás redes sociales.
+###Herramientas dedicadas a la interacción del usuario de la plataforma con otras redes sociales.
 
 ## Alquiler de Bicicletas
 ![](https://github.com/MISO4204-201520/bicitools/blob/master/docs/Alquiler%20de%20bicicletas%20.png)
-### Ofrecer una herramienta de promover la bicicleta como medio de transporte alterno.
+### Una herramienta cuyo objetivo principal es promover la bicicleta como medio de transporte alterno.
 
 ## Arma tu Bici
 ![](https://github.com/MISO4204-201520/bicitools/blob/master/docs/Configurador%20Bicicletas.png)
