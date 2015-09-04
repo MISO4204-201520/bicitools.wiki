@@ -1,8 +1,8 @@
-## Opcional 1
-![](https://github.com/MISO4204-201520/bicitools/blob/master/docs/Opcional%201.png)
+## Alquiler de Bicicletas
+![](https://github.com/MISO4204-201520/bicitools/blob/master/docs/Alquiler%20de%20bicicletas%20.png)
 ### Ofrecer una herramienta de movilidad para los usuarios de bicicletas.
-## Opcional 2
-![](https://github.com/MISO4204-201520/bicitools/blob/master/docs/Opcional%202.png)
+## Arma tu Bici
+![](https://github.com/MISO4204-201520/bicitools/blob/master/docs/Configurador%20Bicicletas.png)
 ### Ofrecer una herramienta para que los usuarios de bicicletas puedan explotar la bicicleta como fuente de trabajo y dinero.
 ##Requerido 1
 ![](https://github.com/MISO4204-201520/bicitools/blob/master/docs/Requerido%201.png)
