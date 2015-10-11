@@ -56,6 +56,8 @@
 **Observaciones:**
 * Se deben retornar los mensajes organizados por el atributo `fecha` de forma ascendente (Desde el más antiguo hasta el más reciente).
 * El formato de fecha puede ser diferente al que se muestra en el Json (En el ejemplo es formato UNIX)
+* El atributo `usuarios` trae los detalles de los usuarios que pertenecen al chat
+  * El atributo `estado` hace referencia a una frase como se coloca en WhatsApp (*Hi there, im using WhatsApp!*)
 * El atributo `recibido` es un boolean se usa para identificar si el mensaje fue recibido o enviado por el usuario:
   * `false` si fue enviado por el usuario.
   * `true` si fue recibido de otro usuario. 
