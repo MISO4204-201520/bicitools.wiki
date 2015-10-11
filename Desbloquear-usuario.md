@@ -2,14 +2,10 @@
 
 **Descripción:** Desbloquea a un usuario previamente bloqueado
 
-**Entrada:** Usuario origen y usuario destino
-```json
-{
-    "usuarioOrigen": "nombre.usuario1",
-    "usuarioDestino": "nombre.usuario2"
-}
+**Entrada:** Id de asociación
 ```
-
+1
+```
 **Salida:** Confirmación de envío
 ```json
 {
@@ -20,3 +16,4 @@
 ```
 
 **Observaciones:**
+* Id de asociación es el registro que asocia a los dos usuarios
