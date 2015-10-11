@@ -17,7 +17,9 @@
         "nombre": "Etiam Augue Massa",
         "nickname": "nombre.usuario4",
         "foto": "http://bicitools.com/imagenes/DJKANQLBVAMLGY.jpg",
-        "estado": "Egestas lorem eleifend non nulla facilisi nam non maximus nisl"
+        "estado": "Egestas lorem eleifend non nulla facilisi nam non maximus nisl",
+        "facebook": "http://www.facebook.com/aliasFacebook4",
+        "twitter": ""
     }
 }
 ```
