@@ -18,13 +18,15 @@
             "nombre": "Etiam Lorem Massa",
             "nickname": "nombre.usuario4",
             "foto": "http://bicitools.com/imagenes/DJKANQLBVAMLGY.jpg",
-            "estado": ""
+            "estado": "",
+            "esAmigo": false
         },
         {
-            "nombre": "Blandit Finibus",
+            "nombre": "BlanditFinibus",
             "nickname": "lorem.usuario2",
             "foto": "",
-            "estado": "Egestas lorem eleifend non nulla facilisi nam non maximus nisl"
+            "estado": "Egestasloremeleifendnonnullafacilisinamnonmaximusnisl",
+            "esAmigo": true
         }
     ]
 }
