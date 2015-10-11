@@ -1,12 +1,11 @@
-# Obtener contactos
-Recibe la lista de chats en los que el usuario a participado
-
+Recibe la lista de chats en los que el usuario ha participado
 
 **Entrada**
 ```json
 // Nombre de usuario
 "tempor.sapien"
 ```
+
 **Salida**
 ```json
 [
@@ -30,6 +29,7 @@ Recibe la lista de chats en los que el usuario a participado
 ```
 
 **Observaciones**
-* EL atributo `recibido` es boolean:
+* EL formato de fecha puede ser diferente al que se muestra en el Json (En el ejemplo es formato UNIX)
+* El atributo `recibido` es boolean:
   * `false` si el mensaje fue enviado por el usuario.
   * `true` si es recibido por otro contacto. 
