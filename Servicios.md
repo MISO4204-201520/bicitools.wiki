@@ -1,14 +1,16 @@
 **Gestión de Usuario**
   - Iniciar sesión
   - Registrar Usuario
-  - Obtener detalles usuario
   - Modificar usuario
 
 **Comunicación**
   - [[Obtener usuario por nickname]]
   - [[Filtrar usuarios]]
   - [[Agregar usuario como amigo]]
+  - [[Eliminar amigo]]
   - [[Bloquear usuario]]
+  - [[Aceptar solicitud de amistad]]
+  - [[Rechazar solicitud de amistad]]
   - [[Obtener amigos de usuario]]
   - [[Obtener contactos bloqueados de usuario]]
   - [[Obtener chats del usuario]]
