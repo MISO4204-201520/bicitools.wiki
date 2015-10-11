@@ -6,6 +6,8 @@
 **Comunicación**
   - [[Obtener usuario por nickname]]
   - [[Filtrar usuarios]]
+  - [[Obtener amigos de usuario]]
+  - [[Obtener usuarios bloqueados de usuario]]
   - [[Agregar usuario como amigo]]
   - [[Eliminar amigo]]
   - [[Bloquear usuario]]
@@ -13,8 +15,6 @@
   - [[Obtener solicitudes de amistad]]
   - [[Aceptar solicitud de amistad]]
   - [[Rechazar solicitud de amistad]]
-  - [[Obtener amigos de usuario]]
-  - [[Obtener contactos bloqueados de usuario]]
   - [[Obtener chats del usuario]]
   - [[Obtener chat por id]]
   - [[Crear chat]]
