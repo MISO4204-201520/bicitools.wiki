@@ -2,13 +2,12 @@
 
 **Descripción:** Recibe la lista de chats en los que el usuario ha participado. Se invoca tan pronto se carga la página de Mensajería
 
-**Entrada:**
-```json
-// Nombre de usuario
+**Entrada:** Nombre de usuario
+```
 "tempor.sapien"
 ```
 
-**Salida:**
+**Salida:** Lista de chats
 ```json
 [
     {
