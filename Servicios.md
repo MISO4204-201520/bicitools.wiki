@@ -9,6 +9,7 @@
   - [[Agregar usuario como amigo]]
   - [[Eliminar amigo]]
   - [[Bloquear usuario]]
+  - [[Desbloquear usuario]]
   - [[Aceptar solicitud de amistad]]
   - [[Rechazar solicitud de amistad]]
   - [[Obtener amigos de usuario]]
