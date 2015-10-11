@@ -1,5 +1,5 @@
 Comunicación
-  - [[ObtenerChatsUsuario]]
+  - [[Obtener chats del usuario]]
   - [[ObtenerChat]]
   - [[ObtenerMensajesChat]]
   - [[CrearChat]]
