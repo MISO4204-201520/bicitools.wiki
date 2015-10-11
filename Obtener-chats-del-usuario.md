@@ -1,5 +1,10 @@
 Recibe la lista de chats en los que el usuario ha participado
 
+**Nombre**
+```
+obtenerChatsUsuario
+```
+
 **Entrada**
 ```json
 // Nombre de usuario
