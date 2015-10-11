@@ -19,14 +19,16 @@
             "nickname": "nombre.usuario4",
             "foto": "http://bicitools.com/imagenes/DJKANQLBVAMLGY.jpg",
             "estado": "",
-            "esAmigo": false
+            "esAmigo": false,
+            "estaBloqueado": false
         },
         {
             "nombre": "BlanditFinibus",
             "nickname": "lorem.usuario2",
             "foto": "",
             "estado": "Egestasloremeleifendnonnullafacilisinamnonmaximusnisl",
-            "esAmigo": true
+            "esAmigo": true,
+            "estaBloqueado": false
         }
     ]
 }
