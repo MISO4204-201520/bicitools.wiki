@@ -1,7 +1,7 @@
 Comunicación
   - [[Obtener chats del usuario]]
   - [[Obtener chat por id]]
-  - [[CrearChat]]
+  - [[Crear chat]]
   - [[ObtenerUsuariosPorNombreUsuario]]
   - [[ObtenerListaAmigos]]
   - [[ObtenerAmigoPorAlias]]
