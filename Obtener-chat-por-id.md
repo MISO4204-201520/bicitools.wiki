@@ -15,24 +15,37 @@
     "description": "ok",
     "data": {
         "nombreChat": "Nam Convallis",
-        "totalUsuarios": 2,
+        "usuarios": [
+            {
+                "nombre": "Etiam Augue Massa",
+                "nickname": "nombre.usuario4",
+                "foto": "http: //bicitools.com/imagenes/DJK#*ANQL$XBVAMLGY.jpg",
+                "estado": ""
+            },
+            {
+                "nombre": "Vestibulum neque",
+                "nickname": "nombre.usuario5",
+                "foto": "",
+                "estado": "Egestas lorem eleifend non nulla facilisi nam non maximus nisl"
+            }
+        ],
         "mensajes": [
             {
-                "texto": "Nam convallis augue fringilla magna hendrerit tempor...",
+                "texto": "Namconvallisauguefringillamagnahendrerit...",
                 "fecha": 1444538449,
-                "nombreUsuario": "Maecenas Tincidunt",
+                "nombreUsuario": "MaecenasTincidunt",
                 "recibido": true
             },
             {
                 "texto": "sapien?",
                 "fecha": 1444538076,
-                "nombreUsuario": "Maecenas Tincidunt",
+                "nombreUsuario": "MaecenasTincidunt",
                 "recibido": true
             },
             {
-                "texto": "Morbi lacinia justo sit amet est fermentum",
+                "texto": "Morbilaciniajustositametestfermentum",
                 "fecha": 1444538076,
-                "nombreUsuario": "Lorem Ipsum",
+                "nombreUsuario": "LoremIpsum",
                 "recibido": false
             }
         ]
