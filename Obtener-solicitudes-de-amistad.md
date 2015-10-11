@@ -3,7 +3,9 @@
 **Descripción:** Obtiene las solicitudes de amistad asociadas al usuario
 
 **Entrada:** Nombre de usuario
-`"nombre.usuario1"`
+```
+"nombre.usuario1"
+```
 
 **Salida:** Solicitudes de amistad
 ```json
