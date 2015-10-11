@@ -2,12 +2,9 @@
 
 **Descripción:** Elimina el estado de amigo al usuario asociado
 
-**Entrada:** Usuario origen y usuario destino
-```json
-{
-    "usuarioOrigen": "nombre.usuario1",
-    "usuarioDestino": "nombre.usuario2"
-}
+**Entrada:** Id de la amistad
+```
+1
 ```
 
 **Salida:** Confirmación de envío
@@ -20,3 +17,4 @@
 ```
 
 **Observaciones:**
+* Id de la amistad es el registro que asocia a los dos usuarios
