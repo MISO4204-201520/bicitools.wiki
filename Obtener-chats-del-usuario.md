@@ -1,17 +1,14 @@
-Recibe la lista de chats en los que el usuario ha participado
+**Nombre:** `obtenerChatsUsuario`
 
-**Nombre**
-```
-obtenerChatsUsuario
-```
+**Descripción:** Recibe la lista de chats en los que el usuario ha participado
 
-**Entrada**
+**Entrada:**
 ```json
 // Nombre de usuario
 "tempor.sapien"
 ```
 
-**Salida**
+**Salida:**
 ```json
 [
     {
@@ -33,7 +30,7 @@ obtenerChatsUsuario
 ]
 ```
 
-**Observaciones**
+**Observaciones:**
 * EL formato de fecha puede ser diferente al que se muestra en el Json (En el ejemplo es formato UNIX)
 * El atributo `recibido` es boolean:
   * `false` si el mensaje fue enviado por el usuario.
