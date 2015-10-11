@@ -6,7 +6,7 @@
 
 **Comunicación**
   - [[Obtener usuario por nickname]]
-  - [[Filtrar usuarios por nickname]]
+  - [[Filtrar usuarios]]
   - [[Agregar usuario como amigo]]
   - [[Bloquear usuario]]
   - [[Obtener amigos de usuario]]
