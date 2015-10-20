@@ -14,6 +14,6 @@ El punto de variación de las redes sociales se abordará mediante la aplicació
 ![](https://raw.githubusercontent.com/MISO4204-201520/bicitools/master/docs/Factory.png)
 
   
-Injection Dependency
+## Injection Dependency
 
 Los desplazamientos vistos individuales o grupales no pueden coexistir en el mismo producto de acuerdo al árbol de variabilidad descrito, de acuerdo a lo anterior la implementación de clases auxiliares que invoquen EJB’s de diferente naturaleza permite brindar al software de diferentes características de acuerdo a las configuraciones entregadas en los archivos config.
