@@ -24,6 +24,6 @@
 * [[Diagrama de clases]]
 * [[Diagrama de componentes]]
 * [[Diagrama de despliegue]]
-* [[Estrategias de Despliegue]]
+* [[Estrategias de Despliegue y Decisiones de Tecnologia]]
 * [[Matriz de subsistemas CU Finales]]
 * [[Servicios]]
