@@ -20,6 +20,8 @@ La interconexión entre cada uno de los módulos se establece a través de servi
 El Front End del proyecto  Bicitools está construido bajo el framework AngularJs de Google utilizando el patrón MVC para realizar el consumo de los servicios REST con gran eficiencia y sencillez. Este aplicativo se integra con el intérprete NodeJs que complementa la funcionalidad del cliente REST mejorando los niveles de integración con librerías externas.
 
 Tecnologías
+
+![](https://raw.githubusercontent.com/MISO4204-201520/bicitools/master/docs/Tecnologias.png)
 * Java V1.7
 * Glasfish V4.1
 * EJB V2.0
