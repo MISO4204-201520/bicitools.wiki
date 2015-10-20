@@ -30,3 +30,7 @@ El Front End del proyecto  Bicitools está construido bajo el framework AngularJ
 * MySQL
 * AngularJs
 * NodeJs
+
+## Archivos Config
+Adicionalmente, el proyecto bicitools cuenta con una serie de archivos de configuración propios de cada módulo desarrollado los cuales tienen como objetivo formar parte vital de las condiciones sobre constantes del producto final.
+
