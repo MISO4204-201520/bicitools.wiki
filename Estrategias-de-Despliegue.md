@@ -1,3 +1,5 @@
+  
+  
 El proyecto Bicitools está diseñado y construido por módulos independientes entre sí con el objetivo de construir componentes desacoplados, soportar un alto nivel de interoperabilidad y permitir el desarrollo continuo del proyecto final.
 
 El Software del Back-End está construido en Java bajo la herramienta Maven que permite desplegar aplicaciones modulares con dependencias simples.
@@ -19,7 +21,7 @@ La interconexión entre cada uno de los módulos se establece a través de servi
 
 El Front End del proyecto  Bicitools está construido bajo el framework AngularJs de Google utilizando el patrón MVC para realizar el consumo de los servicios REST con gran eficiencia y sencillez. Este aplicativo se integra con el intérprete NodeJs que complementa la funcionalidad del cliente REST mejorando los niveles de integración con librerías externas.
 
-Tecnologías
+## Tecnologías
 
 ![](https://raw.githubusercontent.com/MISO4204-201520/bicitools/master/docs/Tecnologias.png)
 * Java V1.7
