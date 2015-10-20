@@ -8,7 +8,7 @@ El código de las aplicaciones del Back-End corresponde a una serie de ejecutabl
 
 http://localhost:8080/
 
-* /bicitoolsgu (Usarios)  
+* /bicitoolsgu (Usuarios - Redes)  
 * /bicitoolsre (Reportes)  
 * /bicitoolsmb (Mi Bici)
 * /bicitoolsru (Rutas)  
