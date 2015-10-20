@@ -8,12 +8,12 @@ El código de las aplicaciones del Back-End corresponde a una serie de ejecutabl
 
 http://localhost:8080/
 
-* /bicitoolsUsuarios  
-* /bicitoolsReportes  
-* /bicitoolsMiBici  
-* /bicitoolsRutas  
-* /bicitoolsMensajes  
-* /bicitoolsDomicilios  
+* /bicitoolsgu (Usarios)  
+* /bicitoolsre (Reportes)  
+* /bicitoolsmb (Mi Bici)
+* /bicitoolsru (Rutas)  
+* /bicitoolsco (Comunicaciones)  
+* /bicitoolsdo (Domicilios)
 
 La interconexión entre cada uno de los módulos se establece a través de servicios REST; Para la etapa inicial de diseño del proyecto se cuenta con un total de 58 servicios Rest, de estos se implementan 45 servicios en el core de Bicitools.
 
