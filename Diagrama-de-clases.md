@@ -1,8 +1,13 @@
 Actualización Entrega 20-10-2015
+## Gestión Usuarios
+![](https://raw.githubusercontent.com/MISO4204-201520/bicitools/master/docs/Gestionusuario.bmp)
+
+## Comunicaciones
 ![](https://raw.githubusercontent.com/MISO4204-201520/bicitools/master/docs/Comunicacion.bmp)
 
-[![Haga clic para verla en su tamaño original](https://raw.githubusercontent.com/MISO4204-201520/bicitools/master/docs/Diagrama%20de%20Clases%20v2.0.jpeg)](https://raw.githubusercontent.com/MISO4204-201520/bicitools/master/docs/Diagrama%20de%20Clases%20v2.0.jpeg)
+## Recorridos
+![](https://raw.githubusercontent.com/MISO4204-201520/bicitools/master/docs/Rutas.bmp)
 
-Haga clic en la imagen para verla en su tamaño original
+## Domicilios
+![](https://raw.githubusercontent.com/MISO4204-201520/bicitools/master/docs/Domicilios.bmp)
 
-[![Haga clic para verla en su tamaño original](https://raw.githubusercontent.com/MISO4204-201520/bicitools/master/docs/Diagrama%20de%20clases%20v1.0.jpg)](https://raw.githubusercontent.com/MISO4204-201520/bicitools/master/docs/Diagrama%20de%20clases%20v1.0.jpg)
