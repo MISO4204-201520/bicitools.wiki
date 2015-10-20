@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/MISO4204-201520/bicitools/master/docs/variabilidad4.png)
