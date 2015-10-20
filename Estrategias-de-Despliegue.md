@@ -6,14 +6,23 @@ El código de las aplicaciones del Back-End corresponde a una serie de ejecutabl
 
 http://localhost:8080/
 
-/bicitoolsUsuarios  
-/bicitoolsReportes  
-/bicitoolsMiBici  
-/bicitoolsRutas  
-/bicitoolsMensajes  
-/bicitoolsDomicilios  
+* /bicitoolsUsuarios  
+* /bicitoolsReportes  
+* /bicitoolsMiBici  
+* /bicitoolsRutas  
+* /bicitoolsMensajes  
+* /bicitoolsDomicilios  
 
 La interconexión entre cada uno de los módulos se establece a través de servicios REST; Para la etapa inicial de diseño del proyecto se cuenta con un total de 58 servicios Rest, de estos se implementan 45 servicios en el core de Bicitools.
 
 ![](https://raw.githubusercontent.com/MISO4204-201520/bicitools/master/docs/Tabla%20de%20servicios.png)
 
+El Front End del proyecto  Bicitools está construido bajo el framework AngularJs de Google utilizando el patrón MVC para realizar el consumo de los servicios REST con gran eficiencia y sencillez. Este aplicativo se integra con el intérprete NodeJs que complementa la funcionalidad del cliente REST mejorando los niveles de integración con librerías externas.
+
+Tecnologías
+* Java V1.7
+* Glasfish V4.1
+* EJB V2.0
+* MySQL
+* AngularJs
+* NodeJs
