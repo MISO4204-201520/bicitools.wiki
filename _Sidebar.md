@@ -23,6 +23,7 @@
 **Entrega Proyecto**
 * [[Diagrama de clases]]
 * [[Diagrama de componentes]]
+* [[Diagrama de Variabilidad]]
 * [[Diagrama de despliegue]]
 * [[Estrategias de Despliegue y Decisiones de Tecnologia]]
 * [[Decisiones de implementación de variabilidad]]
