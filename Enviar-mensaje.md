@@ -6,7 +6,8 @@
 ```json
 {
     "mensaje": "Morbi placerat nibh arcu, in sodales turpis dignissim nec",
-    "usuarioChatId": 1
+    "idChat": 6,
+    "usuario": "usuario1"
 }
 ```
 
