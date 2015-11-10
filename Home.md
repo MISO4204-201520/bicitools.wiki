@@ -23,7 +23,7 @@
 * [[Diagrama de clases]]
 * [[Diagrama de componentes]]
 * [[Diagrama de Variabilidad]]
-* [[Diagrama de Variabilidad 4 Productos]]
+* [[Diagrama de Variabilidad Bicitools]]
 * [[Diagrama de despliegue]]
 * [[Estrategias de Despliegue y Decisiones de Tecnologia]]
 * [[Decisiones de implementación de variabilidad]]
